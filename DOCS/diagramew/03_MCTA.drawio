@@ -1,0 +1,664 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Claude" version="24.7.0" type="device">
+ <diagram id="page1" name="MCTA 1 – Préparation et planification">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1811" math="0" shadow="0">
+   <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="v2" value="&lt;b&gt;MCTA 1 – Préparation de la session et planification des examens&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;OP05 à OP09 – BF12 à BF15, BF19, BF20 – RG04, RG05, RG07, RG10&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+     <mxGeometry x="40" y="20" width="800" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="v3" value="&lt;b&gt;Légende (MCTA – Merise)&lt;/b&gt;&lt;br&gt;Événement externe (déclencheur) : jaune&lt;br&gt;Événement interne / résultat : bleu&lt;br&gt;Résultat négatif / rejet : rouge&lt;br&gt;Synchronisation (ET / OU, conditions) : violet&lt;br&gt;Opération + règles d'émission (R1, R2…) : orange&lt;br&gt;R1, R2 sur une flèche = règle d'émission qui produit le résultat" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fillColor=#f5f5f5;strokeColor=#999999;" vertex="1" parent="1">
+     <mxGeometry x="1420" y="20" width="380" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="v4" value="Demande de création ou de modification d'une session (Responsable)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="630.0" y="100" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v5" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET Responsable authentifié (RG07)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="635.0" y="196" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e6" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v4" target="v5">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v7" value="OP05 – Créer / modifier la session d'examens" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="570.0" y="286" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v8" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si intitulé, période et créneaux valides → Session enregistrée (statut En préparation)&lt;br&gt;R2 : Sinon → Saisie de la session rejetée&lt;br&gt;&lt;i&gt;Données (MCD) : SESSION_EXAMEN, CRENEAU&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v7">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e9" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v5" target="v7">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v10" value="Session enregistrée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="630.0" y="489" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e11" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v7" target="v10">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v12" value="Saisie de la session rejetée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="960.0" y="489" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e13" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v7" target="v12">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v14" value="Demande de création d'un examen (module, date, heure, durée)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="300.0" y="489" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v15" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET E2 ; module et inscriptions disponibles (OP04)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="635.0" y="585" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e16" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v10" target="v15">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e17" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v14" target="v15">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v18" value="OP06 – Créer l'examen" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="570.0" y="675" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v19" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si date et heures comprises dans la période de la session (RG10) → Examen créé (statut Brouillon)&lt;br&gt;R2 : Sinon → Création de l'examen rejetée&lt;br&gt;&lt;i&gt;Données (MCD) : EXAMEN, MODULE, SESSION_EXAMEN&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v18">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e20" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v15" target="v18">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v21" value="Examen créé" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="630.0" y="878" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e22" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v18" target="v21">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v23" value="Création de l'examen rejetée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="960.0" y="878" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e24" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v18" target="v23">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v25" value="Demande d'affectation des salles à l'examen" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="300.0" y="878" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v26" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET E2 ; Responsable authentifié" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="635.0" y="974" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e27" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v21" target="v26">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e28" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v25" target="v26">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v29" value="OP07 – Affecter les salles" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="570.0" y="1064" width="380" height="134" as="geometry" />
+    </mxCell>
+    <mxCell id="v30" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si au moins une salle est sélectionnée → Salles affectées&lt;br&gt;R2 : Sinon → Aucune salle sélectionnée&lt;br&gt;&lt;i&gt;Données (MCD) : AFFECTER_SALLE, SALLE, EXAMEN&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v29">
+     <mxGeometry x="0" y="26" width="380" height="108" as="geometry" />
+    </mxCell>
+    <mxCell id="e31" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v26" target="v29">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v32" value="Salles affectées" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="630.0" y="1252" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e33" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v29" target="v32">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v34" value="Aucune salle sélectionnée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="960.0" y="1252" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e35" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v29" target="v34">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v36" value="Demande d'affectation des surveillants à l'examen" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="300.0" y="1252" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v37" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET E2 ; Responsable authentifié" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="635.0" y="1348" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e38" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v32" target="v37">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e39" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v36" target="v37">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v40" value="OP08 – Affecter les surveillants" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="570.0" y="1438" width="380" height="179" as="geometry" />
+    </mxCell>
+    <mxCell id="v41" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si l'enseignant est disponible sur la période de l'examen (RG05) → Surveillants affectés&lt;br&gt;R2 : Sinon → Affectation du surveillant refusée&lt;br&gt;&lt;i&gt;Données (MCD) : SURVEILLER, ENSEIGNANT, INDISPONIBILITE (consultée)&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v40">
+     <mxGeometry x="0" y="26" width="380" height="153" as="geometry" />
+    </mxCell>
+    <mxCell id="e42" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v37" target="v40">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v43" value="Surveillants affectés" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="630.0" y="1671" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e44" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v40" target="v43">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v45" value="Affectation du surveillant refusée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="960.0" y="1671" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e46" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v40" target="v45">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v47" value="Déclaration d'une période d'indisponibilité (Enseignant)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="1430.0" y="1307.5" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v48" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET Enseignant authentifié" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1435.0" y="1403.5" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e49" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v47" target="v48">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v50" value="OP09 – Déclarer une indisponibilité" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1370.0" y="1493.5" width="380" height="134" as="geometry" />
+    </mxCell>
+    <mxCell id="v51" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si la date de début précède la date de fin → Indisponibilité enregistrée&lt;br&gt;R2 : Sinon → Déclaration rejetée&lt;br&gt;&lt;i&gt;Données (MCD) : INDISPONIBILITE, ENSEIGNANT&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v50">
+     <mxGeometry x="0" y="26" width="380" height="108" as="geometry" />
+    </mxCell>
+    <mxCell id="e52" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v48" target="v50">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v53" value="Indisponibilité enregistrée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1280.0" y="1681.5" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e54" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v50" target="v53">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v55" value="Déclaration d'indisponibilité rejetée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="1580.0" y="1681.5" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e56" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v50" target="v55">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e57" value="consultée (BF20, RG05)" style="endArrow=open;dashed=1;html=1;strokeColor=#666666;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v53" target="v40">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+ <diagram id="page2" name="MCTA 2 – Contrôle et publication">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1678" math="0" shadow="0">
+   <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="v2" value="&lt;b&gt;MCTA 2 – Vérification des conflits, modification, publication et mise à jour du planning&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;OP10 à OP14 et OP19 – BF16 à BF18, BF26 – RG01 à RG06, RG09&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+     <mxGeometry x="40" y="20" width="800" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="v3" value="&lt;b&gt;Légende (MCTA – Merise)&lt;/b&gt;&lt;br&gt;Événement externe (déclencheur) : jaune&lt;br&gt;Événement interne / résultat : bleu&lt;br&gt;Résultat négatif / rejet : rouge&lt;br&gt;Synchronisation (ET / OU, conditions) : violet&lt;br&gt;Opération + règles d'émission (R1, R2…) : orange&lt;br&gt;R1, R2 sur une flèche = règle d'émission qui produit le résultat" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fillColor=#f5f5f5;strokeColor=#999999;" vertex="1" parent="1">
+     <mxGeometry x="1560" y="20" width="380" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="v4" value="Salles affectées (⇐ OP07)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="880.0" y="130" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v5" value="Surveillants affectés (⇐ OP08)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1180.0" y="130" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v6" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;(E1 ET E2) OU E3 : Examen modifié (⇐ OP11)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1035.0" y="226" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e7" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v4" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e8" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v5" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v9" value="OP10 – Vérifier les conflits de planification" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="970.0" y="316" width="380" height="224" as="geometry" />
+    </mxCell>
+    <mxCell id="v10" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si au moins un conflit parmi RG01 (salle), RG02 (capacité), RG03 (étudiant), RG04 (surveillant), RG05 (indisponibilité) → Conflits détectés&lt;br&gt;R2 : Si aucun conflit et examen non encore publié → Aucun conflit&lt;br&gt;R3 : Si aucun conflit et examen déjà publié (RG09) → Planning publié à actualiser&lt;br&gt;&lt;i&gt;Données (MCD) : EXAMEN, AFFECTER_SALLE, SALLE, SURVEILLER, S_INSCRIRE, INDISPONIBILITE&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v9">
+     <mxGeometry x="0" y="26" width="380" height="198" as="geometry" />
+    </mxCell>
+    <mxCell id="e11" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v6" target="v9">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v12" value="Conflits détectés" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="410.0" y="594" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e13" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v9" target="v12">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v14" value="Aucun conflit" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1030.0" y="594" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e15" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v9" target="v14">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v16" value="Planning publié à actualiser" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1650.0" y="594" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e17" value="R3" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v9" target="v16">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v18" value="Demande de suppression d'un examen (Responsable)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="1650.0" y="186" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v19" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET Responsable authentifié (RG07)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1655.0" y="282" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e20" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v18" target="v19">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v21" value="OP12 – Supprimer l'examen (hypothèse H3)" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1590.0" y="372" width="380" height="164" as="geometry" />
+    </mxCell>
+    <mxCell id="v22" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si l'examen existe → Examen supprimé (affectations de salles et de surveillants comprises)&lt;br&gt;R2 : Si l'examen était publié → Planning publié à actualiser&lt;br&gt;&lt;i&gt;Données (MCD) : EXAMEN, AFFECTER_SALLE, SURVEILLER&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v21">
+     <mxGeometry x="0" y="26" width="380" height="138" as="geometry" />
+    </mxCell>
+    <mxCell id="e23" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v19" target="v21">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v24" value="Examen supprimé" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1320.0" y="594" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e25" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v21" target="v24">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e26" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v21" target="v16">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v27" value="Demande de modification d'un examen (Responsable)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="80.0" y="594" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v28" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 OU E2 ; Responsable authentifié (RG07)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="415.0" y="690" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e29" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v12" target="v28">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e30" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v27" target="v28">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v31" value="OP11 – Modifier l'examen" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="780" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v32" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si horaires compris dans la période de la session (RG10) → Examen modifié (déclenche une nouvelle vérification, BF17)&lt;br&gt;R2 : Sinon → Modification rejetée&lt;br&gt;&lt;i&gt;Données (MCD) : EXAMEN, SESSION_EXAMEN&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v31">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e33" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v28" target="v31">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v34" value="Examen modifié" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="410.0" y="983" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e35" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v31" target="v34">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v36" value="Modification de l'examen rejetée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="740.0" y="983" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e37" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v31" target="v36">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v38" value="Demande de publication du planning (Responsable)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="700.0" y="594" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v39" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET E2 ; Responsable authentifié (RG07)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1035.0" y="690" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e40" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v14" target="v39">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e41" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v38" target="v39">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v42" value="OP13 – Publier le planning" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="970.0" y="780" width="380" height="164" as="geometry" />
+    </mxCell>
+    <mxCell id="v43" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si chaque examen a ses salles et ses surveillants requis (RG06) → Planning publié (session Publiée, examens Publiés)&lt;br&gt;R2 : Sinon → Publication refusée (liste des problèmes affichée)&lt;br&gt;&lt;i&gt;Données (MCD) : SESSION_EXAMEN, EXAMEN, AFFECTER_SALLE, SURVEILLER&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v42">
+     <mxGeometry x="0" y="26" width="380" height="138" as="geometry" />
+    </mxCell>
+    <mxCell id="e44" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v39" target="v42">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v45" value="Planning publié" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1030.0" y="998" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e46" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v42" target="v45">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v47" value="Publication refusée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="1360.0" y="998" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e48" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v42" target="v47">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v49" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 : examen publié modifié ou supprimé (RG09)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1655.0" y="690" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e50" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v16" target="v49">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v51" value="OP14 – Mettre à jour le planning publié" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1590.0" y="780" width="380" height="119" as="geometry" />
+    </mxCell>
+    <mxCell id="v52" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Planning publié recalculé avec les nouvelles données → Planning publié mis à jour&lt;br&gt;&lt;i&gt;Données (MCD) : SESSION_EXAMEN, EXAMEN, AFFECTER_SALLE, SURVEILLER&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v51">
+     <mxGeometry x="0" y="26" width="380" height="93" as="geometry" />
+    </mxCell>
+    <mxCell id="e53" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v49" target="v51">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v54" value="Planning publié mis à jour" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1650.0" y="953" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e55" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v51" target="v54">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e56" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v34" target="v6">
+     <mxGeometry relative="1" as="geometry">
+      <Array as="points">
+       <mxPoint x="25" y="1011.0" />
+       <mxPoint x="25" y="252.0" />
+      </Array>
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="v57" value="Opération de planification réalisée (OU : résultats de OP06, OP07, OP08, OP11, OP12, OP13, OP14)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1030.0" y="1164" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v58" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 (OU des événements listés)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1035.0" y="1260" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e59" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v57" target="v58">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v60" value="OP19 – Journaliser l'opération (BF26)" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="970.0" y="1350" width="380" height="134" as="geometry" />
+    </mxCell>
+    <mxCell id="v61" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si l'opération est une création, modification ou suppression → Opération journalisée&lt;br&gt;&lt;i&gt;Données (MCD) : JOURNAL_OPERATION, UTILISATEUR&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v60">
+     <mxGeometry x="0" y="26" width="380" height="108" as="geometry" />
+    </mxCell>
+    <mxCell id="e62" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v58" target="v60">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v63" value="Opération journalisée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1030.0" y="1538" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e64" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v60" target="v63">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+ <diagram id="page3" name="MCTA 3 – Consultation et export">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1330" math="0" shadow="0">
+   <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="v2" value="&lt;b&gt;MCTA 3 – Consultation des plannings et export PDF&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;OP15 à OP18 – BF21 à BF25 – RG08&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+     <mxGeometry x="40" y="20" width="800" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="v3" value="Demande de consultation du planning d'une session (Responsable)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="100" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v4" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET Responsable authentifié" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="355.0" y="196" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v3" target="v4">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v6" value="OP17 – Consulter le planning complet de la session" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="290.0" y="286" width="380" height="164" as="geometry" />
+    </mxCell>
+    <mxCell id="v7" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si une session est sélectionnée → Planning de la session affiché (filtres : date, module, salle, enseignant, filière – BF24)&lt;br&gt;R2 : Sinon → Aucune session sélectionnée&lt;br&gt;&lt;i&gt;Données (MCD) : SESSION_EXAMEN, EXAMEN, MODULE, AFFECTER_SALLE, SURVEILLER, ENSEIGNANT, GROUPE, FILIERE&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v6">
+     <mxGeometry x="0" y="26" width="380" height="138" as="geometry" />
+    </mxCell>
+    <mxCell id="e8" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v4" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v9" value="Planning de la session affiché" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="504" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e10" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v6" target="v9">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v11" value="Aucune session sélectionnée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="680.0" y="504" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e12" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v6" target="v11">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v13" value="Demande d'export du planning en PDF (Responsable)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="20.0" y="504" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v14" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET E2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="355.0" y="600" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e15" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v9" target="v14">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e16" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v13" target="v14">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v17" value="OP18 – Exporter le planning en PDF" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="290.0" y="690" width="380" height="134" as="geometry" />
+    </mxCell>
+    <mxCell id="v18" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si le planning de la session contient au moins un examen → Fichier PDF généré&lt;br&gt;R2 : Sinon → Export impossible&lt;br&gt;&lt;i&gt;Données (MCD) : SESSION_EXAMEN, EXAMEN, SALLE, ENSEIGNANT&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v17">
+     <mxGeometry x="0" y="26" width="380" height="108" as="geometry" />
+    </mxCell>
+    <mxCell id="e19" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v14" target="v17">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v20" value="Fichier PDF du planning généré" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="878" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e21" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v17" target="v20">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v22" value="Export impossible" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="680.0" y="878" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e23" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v17" target="v22">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v24" value="Demande de consultation de son planning (Étudiant)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="980.0" y="100" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v25" value="Planning publié (⇐ OP13, OP14)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1280.0" y="100" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v26" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET E2 ; Étudiant authentifié" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1135.0" y="196" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e27" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v24" target="v26">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e28" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v25" target="v26">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v29" value="OP15 – Consulter mon planning d'examens" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1070.0" y="286" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v30" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si l'étudiant est inscrit à des modules ayant un examen publié → Planning de l'étudiant affiché (uniquement ses examens – RG08)&lt;br&gt;R2 : Sinon → Aucun examen à afficher&lt;br&gt;&lt;i&gt;Données (MCD) : ETUDIANT, S_INSCRIRE, MODULE, EXAMEN, SALLE&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v29">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e31" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v26" target="v29">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v32" value="Planning de l'étudiant affiché" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="980.0" y="489" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e33" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v29" target="v32">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v34" value="Aucun examen à afficher" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="1280.0" y="489" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e35" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v29" target="v34">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v36" value="Demande de consultation de ses surveillances (Enseignant)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="980.0" y="665" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v37" value="Planning publié (⇐ OP13, OP14)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1280.0" y="665" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v38" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET E2 ; Enseignant authentifié" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1135.0" y="761" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e39" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v36" target="v38">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e40" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v37" target="v38">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v41" value="OP16 – Consulter mes surveillances" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1070.0" y="851" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v42" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si l'enseignant surveille des examens publiés → Surveillances de l'enseignant affichées (uniquement les siennes – RG08)&lt;br&gt;R2 : Sinon → Aucune surveillance à afficher&lt;br&gt;&lt;i&gt;Données (MCD) : ENSEIGNANT, SURVEILLER, EXAMEN, SALLE&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v41">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e43" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v38" target="v41">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v44" value="Surveillances de l'enseignant affichées" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="980.0" y="1054" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e45" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v41" target="v44">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v46" value="Aucune surveillance à afficher" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="1280.0" y="1054" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e47" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v41" target="v46">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v48" value="&lt;b&gt;Légende (MCTA – Merise)&lt;/b&gt;&lt;br&gt;Événement externe (déclencheur) : jaune&lt;br&gt;Événement interne / résultat : bleu&lt;br&gt;Résultat négatif / rejet : rouge&lt;br&gt;Synchronisation (ET / OU, conditions) : violet&lt;br&gt;Opération + règles d'émission (R1, R2…) : orange&lt;br&gt;R1, R2 sur une flèche = règle d'émission qui produit le résultat" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fillColor=#f5f5f5;strokeColor=#999999;" vertex="1" parent="1">
+     <mxGeometry x="40" y="1170" width="380" height="110" as="geometry" />
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+ <diagram id="page4" name="MCTA 4 – Accès, comptes, référentiel">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1320" math="0" shadow="0">
+   <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="v2" value="&lt;b&gt;MCTA 4 – Authentification, gestion des comptes et des données de référence&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;OP01 à OP04 – BF01 à BF11 – RG07&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+     <mxGeometry x="40" y="20" width="800" height="50" as="geometry" />
+    </mxCell>
+    <mxCell id="v3" value="Demande de connexion (adresse électronique + mot de passe) – Visiteur" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="100" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v4" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="355.0" y="196" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v3" target="v4">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v6" value="OP01 – Authentifier l'utilisateur et contrôler l'accès" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="290.0" y="286" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v7" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si identifiants valides et compte actif → Utilisateur connecté (rôles chargés, accès contrôlé – BF05)&lt;br&gt;R2 : Sinon → Connexion refusée&lt;br&gt;&lt;i&gt;Données (MCD) : UTILISATEUR, AVOIR_ROLE, ROLE&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v6">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e8" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v4" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v9" value="Utilisateur connecté" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="489" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e10" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v6" target="v9">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v11" value="Connexion refusée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="680.0" y="489" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e12" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v6" target="v11">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v13" value="Demande de réinitialisation du mot de passe" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="1130.0" y="100" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v14" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1135.0" y="196" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e15" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v13" target="v14">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v16" value="OP02 – Réinitialiser le mot de passe" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1070.0" y="286" width="380" height="134" as="geometry" />
+    </mxCell>
+    <mxCell id="v17" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si l'adresse correspond à un compte actif → Mot de passe réinitialisé&lt;br&gt;R2 : Sinon → Demande rejetée&lt;br&gt;&lt;i&gt;Données (MCD) : UTILISATEUR&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v16">
+     <mxGeometry x="0" y="26" width="380" height="108" as="geometry" />
+    </mxCell>
+    <mxCell id="e18" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v14" target="v16">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v19" value="Mot de passe réinitialisé" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1130.0" y="474" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e20" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v16" target="v19">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v21" value="Demande de réinitialisation rejetée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="1460.0" y="474" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e22" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v16" target="v21">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v23" value="Demande de gestion d'un compte (créer, modifier, désactiver, supprimer, attribuer des rôles)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="655" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v24" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET Administrateur authentifié" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="355.0" y="751" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e25" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v23" target="v24">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v26" value="OP03 – Gérer les comptes et les rôles" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="290.0" y="841" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v27" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si données valides (adresse unique, au moins un rôle) → Compte mis à jour&lt;br&gt;R2 : Sinon → Opération sur le compte rejetée&lt;br&gt;&lt;i&gt;Données (MCD) : UTILISATEUR, ROLE, AVOIR_ROLE, ETUDIANT, ENSEIGNANT&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v26">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e28" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v24" target="v26">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v29" value="Compte mis à jour" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="350.0" y="1044" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e30" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v26" target="v29">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v31" value="Opération sur le compte rejetée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="680.0" y="1044" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e32" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v26" target="v31">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v33" value="Demande de mise à jour des données de référence (filières, groupes, modules, salles, enseignants, étudiants, inscriptions)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+     <mxGeometry x="1130.0" y="655" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="v34" value="&lt;b&gt;Synchronisation&lt;/b&gt;&lt;br&gt;E1 ET Responsable autorisé (RG07)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+     <mxGeometry x="1135.0" y="751" width="250" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="e35" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v33" target="v34">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v36" value="OP04 – Gérer les données de référence" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1070.0" y="841" width="380" height="149" as="geometry" />
+    </mxCell>
+    <mxCell id="v37" value="&lt;b&gt;Règles d'émission&lt;/b&gt;&lt;br&gt;R1 : Si données valides → Données de référence à jour (utilisées par OP06)&lt;br&gt;R2 : Sinon → Mise à jour rejetée&lt;br&gt;&lt;i&gt;Données (MCD) : FILIERE, GROUPE, MODULE, SALLE, ENSEIGNANT, ETUDIANT, S_INSCRIRE&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v36">
+     <mxGeometry x="0" y="26" width="380" height="123" as="geometry" />
+    </mxCell>
+    <mxCell id="e38" value="" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;" edge="1" parent="1" source="v34" target="v36">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v39" value="Données de référence à jour" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+     <mxGeometry x="1130.0" y="1044" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e40" value="R1" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v36" target="v39">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v41" value="Mise à jour rejetée" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+     <mxGeometry x="1460.0" y="1044" width="260" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="e42" value="R2" style="endArrow=classic;html=1;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v36" target="v41">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v43" value="&lt;b&gt;Légende (MCTA – Merise)&lt;/b&gt;&lt;br&gt;Événement externe (déclencheur) : jaune&lt;br&gt;Événement interne / résultat : bleu&lt;br&gt;Résultat négatif / rejet : rouge&lt;br&gt;Synchronisation (ET / OU, conditions) : violet&lt;br&gt;Opération + règles d'émission (R1, R2…) : orange&lt;br&gt;R1, R2 sur une flèche = règle d'émission qui produit le résultat" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fillColor=#f5f5f5;strokeColor=#999999;" vertex="1" parent="1">
+     <mxGeometry x="40" y="1160" width="380" height="110" as="geometry" />
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+</mxfile>

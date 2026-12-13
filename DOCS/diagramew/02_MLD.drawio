@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Claude" version="24.7.0" type="device">
+ <diagram id="page1" name="MLD – Schéma relationnel">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1400" math="0" shadow="0">
+   <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="v2" value="ROLE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="40" y="170" width="285" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="v3" value="&lt;b&gt;&lt;u&gt;id_role&lt;/u&gt;&lt;/b&gt;&lt;br&gt;libelle_role &lt;font color=&quot;#666666&quot;&gt;[UNIQUE]&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v2">
+     <mxGeometry x="0" y="26" width="285" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="v4" value="AVOIR_ROLE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="440" y="170" width="285" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="v5" value="&lt;b&gt;&lt;u&gt;# id_utilisateur&lt;/u&gt;&lt;/b&gt; → UTILISATEUR&lt;br&gt;&lt;b&gt;&lt;u&gt;# id_role&lt;/u&gt;&lt;/b&gt; → ROLE" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v4">
+     <mxGeometry x="0" y="26" width="285" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="v6" value="UTILISATEUR" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="850" y="170" width="285" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="v7" value="&lt;b&gt;&lt;u&gt;id_utilisateur&lt;/u&gt;&lt;/b&gt;&lt;br&gt;nom_complet&lt;br&gt;email &lt;font color=&quot;#666666&quot;&gt;[UNIQUE]&lt;/font&gt;&lt;br&gt;mot_de_passe_hache&lt;br&gt;actif" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v6">
+     <mxGeometry x="0" y="26" width="285" height="102" as="geometry" />
+    </mxCell>
+    <mxCell id="v8" value="JOURNAL_OPERATION" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1260" y="170" width="285" height="146" as="geometry" />
+    </mxCell>
+    <mxCell id="v9" value="&lt;b&gt;&lt;u&gt;id_journal&lt;/u&gt;&lt;/b&gt;&lt;br&gt;date_operation&lt;br&gt;type_operation&lt;br&gt;objet_concerne&lt;br&gt;id_objet_concerne&lt;br&gt;# id_utilisateur → UTILISATEUR &lt;font color=&quot;#666666&quot;&gt;[NULL]&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v8">
+     <mxGeometry x="0" y="26" width="285" height="120" as="geometry" />
+    </mxCell>
+    <mxCell id="v10" value="FILIERE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="40" y="440" width="285" height="92" as="geometry" />
+    </mxCell>
+    <mxCell id="v11" value="&lt;b&gt;&lt;u&gt;id_filiere&lt;/u&gt;&lt;/b&gt;&lt;br&gt;code_filiere &lt;font color=&quot;#666666&quot;&gt;[UNIQUE]&lt;/font&gt;&lt;br&gt;nom_filiere" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v10">
+     <mxGeometry x="0" y="26" width="285" height="66" as="geometry" />
+    </mxCell>
+    <mxCell id="v12" value="GROUPE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="440" y="440" width="285" height="92" as="geometry" />
+    </mxCell>
+    <mxCell id="v13" value="&lt;b&gt;&lt;u&gt;id_groupe&lt;/u&gt;&lt;/b&gt;&lt;br&gt;nom_groupe&lt;br&gt;# id_filiere → FILIERE" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v12">
+     <mxGeometry x="0" y="26" width="285" height="66" as="geometry" />
+    </mxCell>
+    <mxCell id="v14" value="ETUDIANT" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="850" y="440" width="285" height="146" as="geometry" />
+    </mxCell>
+    <mxCell id="v15" value="&lt;b&gt;&lt;u&gt;id_etudiant&lt;/u&gt;&lt;/b&gt;&lt;br&gt;matricule &lt;font color=&quot;#666666&quot;&gt;[UNIQUE]&lt;/font&gt;&lt;br&gt;nom&lt;br&gt;prenom&lt;br&gt;# id_groupe → GROUPE&lt;br&gt;# id_utilisateur → UTILISATEUR &lt;font color=&quot;#666666&quot;&gt;[UNIQUE, NULL]&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v14">
+     <mxGeometry x="0" y="26" width="285" height="120" as="geometry" />
+    </mxCell>
+    <mxCell id="v16" value="ENSEIGNANT" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1260" y="440" width="285" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="v17" value="&lt;b&gt;&lt;u&gt;id_enseignant&lt;/u&gt;&lt;/b&gt;&lt;br&gt;nom&lt;br&gt;prenom&lt;br&gt;# id_utilisateur → UTILISATEUR &lt;font color=&quot;#666666&quot;&gt;[UNIQUE, NULL]&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v16">
+     <mxGeometry x="0" y="26" width="285" height="84" as="geometry" />
+    </mxCell>
+    <mxCell id="v18" value="INDISPONIBILITE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1670" y="440" width="285" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="v19" value="&lt;b&gt;&lt;u&gt;id_indisponibilite&lt;/u&gt;&lt;/b&gt;&lt;br&gt;debut_indisponibilite&lt;br&gt;fin_indisponibilite&lt;br&gt;# id_enseignant → ENSEIGNANT" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v18">
+     <mxGeometry x="0" y="26" width="285" height="84" as="geometry" />
+    </mxCell>
+    <mxCell id="v20" value="S_INSCRIRE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="440" y="760" width="285" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="v21" value="&lt;b&gt;&lt;u&gt;# id_etudiant&lt;/u&gt;&lt;/b&gt; → ETUDIANT&lt;br&gt;&lt;b&gt;&lt;u&gt;# id_module&lt;/u&gt;&lt;/b&gt; → MODULE" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v20">
+     <mxGeometry x="0" y="26" width="285" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="v22" value="MODULE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="850" y="760" width="285" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="v23" value="&lt;b&gt;&lt;u&gt;id_module&lt;/u&gt;&lt;/b&gt;&lt;br&gt;code_module &lt;font color=&quot;#666666&quot;&gt;[UNIQUE]&lt;/font&gt;&lt;br&gt;intitule_module&lt;br&gt;duree_examen_min" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v22">
+     <mxGeometry x="0" y="26" width="285" height="84" as="geometry" />
+    </mxCell>
+    <mxCell id="v24" value="EXAMEN" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1260" y="760" width="285" height="164" as="geometry" />
+    </mxCell>
+    <mxCell id="v25" value="&lt;b&gt;&lt;u&gt;id_examen&lt;/u&gt;&lt;/b&gt;&lt;br&gt;date_examen&lt;br&gt;heure_debut&lt;br&gt;duree_min&lt;br&gt;statut_examen&lt;br&gt;# id_module → MODULE&lt;br&gt;# id_session → SESSION_EXAMEN" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v24">
+     <mxGeometry x="0" y="26" width="285" height="138" as="geometry" />
+    </mxCell>
+    <mxCell id="v26" value="SURVEILLER" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1670" y="760" width="285" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="v27" value="&lt;b&gt;&lt;u&gt;# id_examen&lt;/u&gt;&lt;/b&gt; → EXAMEN&lt;br&gt;&lt;b&gt;&lt;u&gt;# id_enseignant&lt;/u&gt;&lt;/b&gt; → ENSEIGNANT" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v26">
+     <mxGeometry x="0" y="26" width="285" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="v28" value="CRENEAU" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="440" y="1050" width="285" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="v29" value="&lt;b&gt;&lt;u&gt;id_creneau&lt;/u&gt;&lt;/b&gt;&lt;br&gt;date_creneau&lt;br&gt;heure_debut_creneau&lt;br&gt;heure_fin_creneau&lt;br&gt;# id_session → SESSION_EXAMEN" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v28">
+     <mxGeometry x="0" y="26" width="285" height="102" as="geometry" />
+    </mxCell>
+    <mxCell id="v30" value="SESSION_EXAMEN" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="850" y="1050" width="285" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="v31" value="&lt;b&gt;&lt;u&gt;id_session&lt;/u&gt;&lt;/b&gt;&lt;br&gt;intitule_session&lt;br&gt;date_debut&lt;br&gt;date_fin&lt;br&gt;statut_session" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v30">
+     <mxGeometry x="0" y="26" width="285" height="102" as="geometry" />
+    </mxCell>
+    <mxCell id="v32" value="AFFECTER_SALLE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1260" y="1050" width="285" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="v33" value="&lt;b&gt;&lt;u&gt;# id_examen&lt;/u&gt;&lt;/b&gt; → EXAMEN&lt;br&gt;&lt;b&gt;&lt;u&gt;# id_salle&lt;/u&gt;&lt;/b&gt; → SALLE" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v32">
+     <mxGeometry x="0" y="26" width="285" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="v34" value="SALLE" style="swimlane;html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;startSize=26;collapsible=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#FFFFFF;marginBottom=0;" vertex="1" parent="1">
+     <mxGeometry x="1670" y="1050" width="285" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="v35" value="&lt;b&gt;&lt;u&gt;id_salle&lt;/u&gt;&lt;/b&gt;&lt;br&gt;nom_salle&lt;br&gt;capacite&lt;br&gt;equipements &lt;font color=&quot;#666666&quot;&gt;[NULL]&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;spacingLeft=8;spacingRight=6;spacingTop=4;fontSize=11;" vertex="1" parent="v34">
+     <mxGeometry x="0" y="26" width="285" height="84" as="geometry" />
+    </mxCell>
+    <mxCell id="e36" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v4" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e37" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v4" target="v2">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e38" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v12" target="v10">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e39" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v14" target="v12">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e40" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v14" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e41" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v16" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e42" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v18" target="v16">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e43" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v20" target="v14">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e44" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v20" target="v22">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e45" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v24" target="v22">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e46" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v24" target="v30">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e47" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v26" target="v24">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e48" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v26" target="v16">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e49" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v28" target="v30">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e50" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v32" target="v24">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e51" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v32" target="v34">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e52" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#555555;strokeWidth=1;" edge="1" parent="1" source="v8" target="v6">
+     <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="v53" value="&lt;b&gt;MLD – Planification des examens&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Modèle Logique de Données relationnel (Merise 2) – dérivé du MCD&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+     <mxGeometry x="40" y="40" width="700" height="60" as="geometry" />
+    </mxCell>
+    <mxCell id="v54" value="&lt;b&gt;Légende&lt;/b&gt;&lt;br&gt;&lt;b&gt;&lt;u&gt;souligné gras&lt;/u&gt;&lt;/b&gt; = clé primaire (PK)&lt;br&gt;# = clé étrangère (FK) → table référencée&lt;br&gt;&lt;b&gt;&lt;u&gt;# col&lt;/u&gt;&lt;/b&gt; = PK composée dont les éléments sont aussi des FK&lt;br&gt;[NULL] = facultatif · [UNIQUE] = unicité&lt;br&gt;Flèche : table portant la FK → table référencée" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fillColor=#f5f5f5;strokeColor=#999999;" vertex="1" parent="1">
+     <mxGeometry x="1600" y="40" width="380" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="v55" value="&lt;b&gt;Règles de passage MCD → MLD appliquées&lt;/b&gt;&lt;br&gt;R1 : chaque entité devient une table ; l'identifiant devient la clé primaire&lt;br&gt;R2 : association binaire (x,N)–(1,1) : la clé de l'entité côté N migre en FK dans la table de l'entité côté (1,1) (ex. EXAMEN.id_module, GROUPE.id_filiere)&lt;br&gt;R3 : association (0,N)–(0,N) ou (1,N)–(0,N) : table associative, PK = concaténation des deux identifiants (S_INSCRIRE, AVOIR_ROLE, AFFECTER_SALLE, SURVEILLER)&lt;br&gt;R4 : association (0,1)–(0,1) : FK facultative et unique dans ETUDIANT et ENSEIGNANT (id_utilisateur)&lt;br&gt;R5 : association (0,1)–(0,N) : FK facultative (JOURNAL_OPERATION.id_utilisateur)" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fillColor=#ffffff;strokeColor=#999999;dashed=1;" vertex="1" parent="1">
+     <mxGeometry x="40" y="760" width="360" height="330" as="geometry" />
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+ <diagram id="page2" name="MLD – Notation textuelle">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+   <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="v2" value="&lt;b&gt;Schéma relationnel (notation Merise : &lt;u&gt;clé primaire&lt;/u&gt; soulignée, # clé étrangère)&lt;/b&gt;&lt;br&gt;&lt;br&gt;ROLE (&lt;u&gt;id_role&lt;/u&gt;, libelle_role)&lt;br&gt;UTILISATEUR (&lt;u&gt;id_utilisateur&lt;/u&gt;, nom_complet, email, mot_de_passe_hache, actif)&lt;br&gt;AVOIR_ROLE (&lt;u&gt;#id_utilisateur&lt;/u&gt;, &lt;u&gt;#id_role&lt;/u&gt;)&lt;br&gt;JOURNAL_OPERATION (&lt;u&gt;id_journal&lt;/u&gt;, date_operation, type_operation, objet_concerne, id_objet_concerne, #id_utilisateur)&lt;br&gt;FILIERE (&lt;u&gt;id_filiere&lt;/u&gt;, code_filiere, nom_filiere)&lt;br&gt;GROUPE (&lt;u&gt;id_groupe&lt;/u&gt;, nom_groupe, #id_filiere)&lt;br&gt;ETUDIANT (&lt;u&gt;id_etudiant&lt;/u&gt;, matricule, nom, prenom, #id_groupe, #id_utilisateur)&lt;br&gt;ENSEIGNANT (&lt;u&gt;id_enseignant&lt;/u&gt;, nom, prenom, #id_utilisateur)&lt;br&gt;INDISPONIBILITE (&lt;u&gt;id_indisponibilite&lt;/u&gt;, debut_indisponibilite, fin_indisponibilite, #id_enseignant)&lt;br&gt;MODULE (&lt;u&gt;id_module&lt;/u&gt;, code_module, intitule_module, duree_examen_min)&lt;br&gt;S_INSCRIRE (&lt;u&gt;#id_etudiant&lt;/u&gt;, &lt;u&gt;#id_module&lt;/u&gt;)&lt;br&gt;SESSION_EXAMEN (&lt;u&gt;id_session&lt;/u&gt;, intitule_session, date_debut, date_fin, statut_session)&lt;br&gt;CRENEAU (&lt;u&gt;id_creneau&lt;/u&gt;, date_creneau, heure_debut_creneau, heure_fin_creneau, #id_session)&lt;br&gt;EXAMEN (&lt;u&gt;id_examen&lt;/u&gt;, date_examen, heure_debut, duree_min, statut_examen, #id_module, #id_session)&lt;br&gt;SALLE (&lt;u&gt;id_salle&lt;/u&gt;, nom_salle, capacite, equipements)&lt;br&gt;AFFECTER_SALLE (&lt;u&gt;#id_examen&lt;/u&gt;, &lt;u&gt;#id_salle&lt;/u&gt;)&lt;br&gt;SURVEILLER (&lt;u&gt;#id_examen&lt;/u&gt;, &lt;u&gt;#id_enseignant&lt;/u&gt;)&lt;br&gt;&lt;br&gt;&lt;b&gt;Contraintes d'intégrité référentielle (FK → PK)&lt;/b&gt;&lt;br&gt;&lt;br&gt;AVOIR_ROLE.id_utilisateur → UTILISATEUR · AVOIR_ROLE.id_role → ROLE · GROUPE.id_filiere → FILIERE&lt;br&gt;ETUDIANT.id_groupe → GROUPE · ETUDIANT.id_utilisateur → UTILISATEUR (NULL, UNIQUE) · ENSEIGNANT.id_utilisateur → UTILISATEUR (NULL, UNIQUE)&lt;br&gt;INDISPONIBILITE.id_enseignant → ENSEIGNANT · S_INSCRIRE.id_etudiant → ETUDIANT · S_INSCRIRE.id_module → MODULE&lt;br&gt;CRENEAU.id_session → SESSION_EXAMEN · EXAMEN.id_module → MODULE · EXAMEN.id_session → SESSION_EXAMEN&lt;br&gt;AFFECTER_SALLE.id_examen → EXAMEN · AFFECTER_SALLE.id_salle → SALLE · SURVEILLER.id_examen → EXAMEN · SURVEILLER.id_enseignant → ENSEIGNANT&lt;br&gt;JOURNAL_OPERATION.id_utilisateur → UTILISATEUR (NULL : compte supprimé)" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontSize=13;fillColor=#ffffff;strokeColor=#82b366;" vertex="1" parent="1">
+     <mxGeometry x="40" y="40" width="1560" height="640" as="geometry" />
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+</mxfile>
